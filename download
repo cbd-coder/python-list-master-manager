@@ -1,0 +1,11 @@
+__pycache__/
+.buildenv/
+build/
+dist/
+*.spec
+*.sqlite3
+*.sqlite3-*
+*.xlsx
+
+# Allow the fictional test workbook only
+!samples/Sample_Master.xlsx
